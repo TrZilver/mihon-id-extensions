@@ -51,18 +51,12 @@ def main() -> None:
     extensions.sort(key=lambda e: e["name"].lower())
     (OUT / "index.min.json").write_text(json.dumps(extensions, separators=(",", ":")))
     (OUT / "repo.json").write_text(json.dumps({
-        "name": "Gilbert Indonesian Extensions",
-        "badgeLabel": "ID",
-        "description": "Manga/manhwa sources in Bahasa Indonesia for Mihon & Aniyomi",
-        "extensionList": {"extensions": [
-            {
-                "name": e["name"],
-                "packageName": e["pkg"],
-                "resources": {"apkUrl": f"https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/{e['apk']}"},
-                "meta": {"language": "id", "nsfw": bool(e["nsfw"])},
-                "sources": [{"id": s["id"], "name": s["name"], "lang": s["lang"], "baseUrl": s["baseUrl"]} for s in e["sources"]],
-            } for e in extensions
-        ]},
+        "meta": {
+            "name": "Gilbert Indonesian Extensions",
+            "shortName": "GilID",
+            "website": "https://github.com/TrZilver/mihon-id-extensions",
+            "signingKeyFingerprint": "d95b2772840764f495e607774e5996ced1a01d2f706c85cf62f415a0d4f5cd11",
+        },
     }, indent=2))
     print(f"wrote {len(extensions)} extensions to repo/")
 
