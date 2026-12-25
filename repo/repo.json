@@ -1,0 +1,1833 @@
+{
+  "name": "Gilbert Indonesian Extensions",
+  "badgeLabel": "ID",
+  "description": "Manga/manhwa sources in Bahasa Indonesia for Mihon & Aniyomi",
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Aarlas",
+        "packageName": "eu.kanade.tachiyomi.extension.id.aarlas",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.aarlas-v1.6.23.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 6495978594979776478,
+            "name": "Aarlas",
+            "lang": "id",
+            "baseUrl": "https://www.arlas.online"
+          }
+        ]
+      },
+      {
+        "name": "Ainz Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.id.ainzscansid",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.ainzscansid-v1.6.9.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 6828652413569586396,
+            "name": "Ainz Scans",
+            "lang": "id",
+            "baseUrl": "https://v1.ainzscans.uk"
+          }
+        ]
+      },
+      {
+        "name": "APKOMIK",
+        "packageName": "eu.kanade.tachiyomi.extension.id.apkomik",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.apkomik-v1.6.2.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 6001354913238297546,
+            "name": "APKOMIK",
+            "lang": "id",
+            "baseUrl": "https://01.apkomik.com"
+          }
+        ]
+      },
+      {
+        "name": "Area Komik",
+        "packageName": "eu.kanade.tachiyomi.extension.id.areakomik",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.areakomik-v1.6.1.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 7657318872152395076,
+            "name": "Area Komik",
+            "lang": "id",
+            "baseUrl": "https://areakomik.com"
+          }
+        ]
+      },
+      {
+        "name": "Astral Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.id.astralscans",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.astralscans-v1.6.14.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 829250309114015686,
+            "name": "Astral Scans",
+            "lang": "id",
+            "baseUrl": "https://astralscans.site"
+          }
+        ]
+      },
+      {
+        "name": "BacaKomik",
+        "packageName": "eu.kanade.tachiyomi.extension.id.bacakomik",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.bacakomik-v1.6.5.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 4383360263234319058,
+            "name": "BacaKomik",
+            "lang": "id",
+            "baseUrl": "https://bacakomik.my"
+          }
+        ]
+      },
+      {
+        "name": "BacaKomik.pics",
+        "packageName": "eu.kanade.tachiyomi.extension.id.bacakomikpics",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.bacakomikpics-v1.6.1.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 3514720791890439676,
+            "name": "BacaKomik.pics",
+            "lang": "id",
+            "baseUrl": "https://bacakomik.pics"
+          }
+        ]
+      },
+      {
+        "name": "Bacami",
+        "packageName": "eu.kanade.tachiyomi.extension.id.bacami",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.bacami-v1.6.3.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 2677079941490683989,
+            "name": "Bacami",
+            "lang": "id",
+            "baseUrl": "https://v1.bacami.site"
+          }
+        ]
+      },
+      {
+        "name": "CGBUM",
+        "packageName": "eu.kanade.tachiyomi.extension.id.cgbum",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.cgbum-v1.6.3.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 1830727736083703316,
+            "name": "CGBUM",
+            "lang": "id",
+            "baseUrl": "https://cgbum.com"
+          }
+        ]
+      },
+      {
+        "name": "Comicaso",
+        "packageName": "eu.kanade.tachiyomi.extension.id.comicaso",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.comicaso-v1.6.7.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 1390978553596884683,
+            "name": "Comicaso",
+            "lang": "id",
+            "baseUrl": "https://comicaso.co"
+          }
+        ]
+      },
+      {
+        "name": "CosmicScans",
+        "packageName": "eu.kanade.tachiyomi.extension.id.cosmicscansid",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.cosmicscansid-v1.6.5.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 6559481336553833282,
+            "name": "CosmicScans",
+            "lang": "id",
+            "baseUrl": "https://04.cosmicscans.to"
+          }
+        ]
+      },
+      {
+        "name": "CrotPedia",
+        "packageName": "eu.kanade.tachiyomi.extension.id.crotpedia",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.crotpedia-v1.6.6.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 4023890583976163058,
+            "name": "CrotPedia",
+            "lang": "id",
+            "baseUrl": "https://crotpedia.net"
+          }
+        ]
+      },
+      {
+        "name": "Dojing.net",
+        "packageName": "eu.kanade.tachiyomi.extension.id.dojingnet",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.dojingnet-v1.6.3.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 8062443260299418342,
+            "name": "Dojing.net",
+            "lang": "id",
+            "baseUrl": "https://dojing.net"
+          }
+        ]
+      },
+      {
+        "name": "Doujindesu",
+        "packageName": "eu.kanade.tachiyomi.extension.id.doujindesu",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.doujindesu-v1.6.5.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 7704282043609669342,
+            "name": "Doujindesu",
+            "lang": "id",
+            "baseUrl": "https://doujin.desu.xxx"
+          }
+        ]
+      },
+      {
+        "name": "Doujinku",
+        "packageName": "eu.kanade.tachiyomi.extension.id.doujinku",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.doujinku-v1.6.5.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 4688509366795716377,
+            "name": "Doujinku",
+            "lang": "id",
+            "baseUrl": "https://doujinku.org"
+          }
+        ]
+      },
+      {
+        "name": "DreamTeams Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.id.dreamteamsscans",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.dreamteamsscans-v1.6.9.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 4473891485969679132,
+            "name": "DreamTeams Scans",
+            "lang": "id",
+            "baseUrl": "https://dreamteams.ink"
+          }
+        ]
+      },
+      {
+        "name": "Hatsu",
+        "packageName": "eu.kanade.tachiyomi.extension.id.hatsu",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.hatsu-v1.6.1.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 1840452132329278534,
+            "name": "Hatsu",
+            "lang": "id",
+            "baseUrl": "https://new.hatsu.to"
+          }
+        ]
+      },
+      {
+        "name": "Hentai Crot",
+        "packageName": "eu.kanade.tachiyomi.extension.id.hentaicrot",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.hentaicrot-v1.6.1.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 1764268677652741702,
+            "name": "Hentai Crot",
+            "lang": "id",
+            "baseUrl": "https://hentaicrot.com"
+          }
+        ]
+      },
+      {
+        "name": "Holotoon",
+        "packageName": "eu.kanade.tachiyomi.extension.id.holotoon",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.holotoon-v1.6.6.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 3970113862660733375,
+            "name": "Holotoon",
+            "lang": "id",
+            "baseUrl": "https://holodek.run"
+          }
+        ]
+      },
+      {
+        "name": "Hwago",
+        "packageName": "eu.kanade.tachiyomi.extension.id.hwago",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.hwago-v1.6.61.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 5490253431755133280,
+            "name": "Hwago",
+            "lang": "id",
+            "baseUrl": "https://01.hwago.com"
+          }
+        ]
+      },
+      {
+        "name": "Ikiru",
+        "packageName": "eu.kanade.tachiyomi.extension.id.mangatale",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.mangatale-v1.6.66.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 2471382203854600486,
+            "name": "Ikiru",
+            "lang": "id",
+            "baseUrl": "https://v1.ikiru.wtf"
+          }
+        ]
+      },
+      {
+        "name": "IniOtaku",
+        "packageName": "eu.kanade.tachiyomi.extension.id.iniotaku",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.iniotaku-v1.6.20.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 5311518849697361922,
+            "name": "IniOtaku",
+            "lang": "id",
+            "baseUrl": "https://www.iniotaku2.com"
+          }
+        ]
+      },
+      {
+        "name": "Izanami Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.id.izanamiscans",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.izanamiscans-v1.6.3.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 831567442922111170,
+            "name": "Izanami Scans",
+            "lang": "id",
+            "baseUrl": "https://izanamiscans.my.id"
+          }
+        ]
+      },
+      {
+        "name": "Kaguya",
+        "packageName": "eu.kanade.tachiyomi.extension.id.yubikiri",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.yubikiri-v1.6.68.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 3822381168124807791,
+            "name": "Kaguya",
+            "lang": "id",
+            "baseUrl": "https://01.kaguya.re"
+          }
+        ]
+      },
+      {
+        "name": "Kanzenin",
+        "packageName": "eu.kanade.tachiyomi.extension.id.kanzenin",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.kanzenin-v1.6.3.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 8834320474567176246,
+            "name": "Kanzenin",
+            "lang": "id",
+            "baseUrl": "https://kanzenin.info"
+          }
+        ]
+      },
+      {
+        "name": "Keikomik",
+        "packageName": "eu.kanade.tachiyomi.extension.id.keikomik",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.keikomik-v1.6.1.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 9193340322612780041,
+            "name": "Keikomik",
+            "lang": "id",
+            "baseUrl": "https://keikomik.net"
+          }
+        ]
+      },
+      {
+        "name": "Kiryuu",
+        "packageName": "eu.kanade.tachiyomi.extension.id.kiryuu",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.kiryuu-v1.6.62.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 3639673976007021338,
+            "name": "Kiryuu",
+            "lang": "id",
+            "baseUrl": "https://v8.kiryuu.to"
+          }
+        ]
+      },
+      {
+        "name": "KlikManga",
+        "packageName": "eu.kanade.tachiyomi.extension.id.klikmanga",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.klikmanga-v1.6.72.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 5213948951740602020,
+            "name": "KlikManga",
+            "lang": "id",
+            "baseUrl": "https://klikmanga.org"
+          }
+        ]
+      },
+      {
+        "name": "Kombatch",
+        "packageName": "eu.kanade.tachiyomi.extension.id.kombatch",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.kombatch-v1.6.2.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 911623545095065045,
+            "name": "Kombatch",
+            "lang": "id",
+            "baseUrl": "https://kombatch.cc"
+          }
+        ]
+      },
+      {
+        "name": "Komik AV",
+        "packageName": "eu.kanade.tachiyomi.extension.id.komikav",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.komikav-v1.6.8.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 7875815514004535629,
+            "name": "Komik AV",
+            "lang": "id",
+            "baseUrl": "https://komikav.net"
+          }
+        ]
+      },
+      {
+        "name": "Komik Dewasa",
+        "packageName": "eu.kanade.tachiyomi.extension.id.komikdewasa",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.komikdewasa-v1.6.2.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 8753851309776247979,
+            "name": "Komik Dewasak",
+            "lang": "id",
+            "baseUrl": "https://komikdewasa.mom"
+          }
+        ]
+      },
+      {
+        "name": "Komik Dewasa Art",
+        "packageName": "eu.kanade.tachiyomi.extension.id.komikdewasaart",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.komikdewasaart-v1.6.2.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 6053881646324024096,
+            "name": "Komik Dewasa Art",
+            "lang": "id",
+            "baseUrl": "https://komikdewasa.art"
+          }
+        ]
+      },
+      {
+        "name": "Komik Next G Online",
+        "packageName": "eu.kanade.tachiyomi.extension.id.komiknextgonline",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.komiknextgonline-v1.6.1.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 5850393134813310906,
+            "name": "Komik Next G Online",
+            "lang": "id",
+            "baseUrl": "https://komiknextgonline.com"
+          }
+        ]
+      },
+      {
+        "name": "Komik Station",
+        "packageName": "eu.kanade.tachiyomi.extension.id.komikstation",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.komikstation-v1.6.10.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 6148605743576635261,
+            "name": "Komik Station",
+            "lang": "id",
+            "baseUrl": "https://komikstation.org"
+          }
+        ]
+      },
+      {
+        "name": "Komikindo",
+        "packageName": "eu.kanade.tachiyomi.extension.id.komikindo",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.komikindo-v1.6.13.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 1210328269637877420,
+            "name": "Komikindo",
+            "lang": "id",
+            "baseUrl": "https://komikindo.click"
+          }
+        ]
+      },
+      {
+        "name": "KomikIndoID",
+        "packageName": "eu.kanade.tachiyomi.extension.id.komikindoid",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.komikindoid-v1.6.5.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 5384836574731339537,
+            "name": "KomikIndoID",
+            "lang": "id",
+            "baseUrl": "https://komikindo.sh"
+          }
+        ]
+      },
+      {
+        "name": "Komikmu",
+        "packageName": "eu.kanade.tachiyomi.extension.id.komikmu",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.komikmu-v1.6.2.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 3003360347791538503,
+            "name": "Komikmu",
+            "lang": "id",
+            "baseUrl": "https://komikmu.top"
+          }
+        ]
+      },
+      {
+        "name": "KomikNesia",
+        "packageName": "eu.kanade.tachiyomi.extension.id.komiknesia",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.komiknesia-v1.6.6.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 8916278596443930510,
+            "name": "KomikNesia",
+            "lang": "id",
+            "baseUrl": "https://v2.komiknesiaku.com"
+          }
+        ]
+      },
+      {
+        "name": "KomikRealm",
+        "packageName": "eu.kanade.tachiyomi.extension.id.komikrealm",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.komikrealm-v1.6.1.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 6398435372809698551,
+            "name": "KomikRealm",
+            "lang": "id",
+            "baseUrl": "https://komikrealm.org"
+          }
+        ]
+      },
+      {
+        "name": "Komiktap",
+        "packageName": "eu.kanade.tachiyomi.extension.id.komiktap",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.komiktap-v1.6.7.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 8162933120097302217,
+            "name": "Komiktap",
+            "lang": "id",
+            "baseUrl": "https://komiktap.info"
+          }
+        ]
+      },
+      {
+        "name": "Komiku",
+        "packageName": "eu.kanade.tachiyomi.extension.id.komiku",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.komiku-v1.6.4.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 4838485846640015979,
+            "name": "Komiku",
+            "lang": "id",
+            "baseUrl": "https://komiku.org"
+          }
+        ]
+      },
+      {
+        "name": "Komiku.com",
+        "packageName": "eu.kanade.tachiyomi.extension.id.komikucom",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.komikucom-v1.6.38.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 8489420317813224728,
+            "name": "Komiku.com",
+            "lang": "id",
+            "baseUrl": "https://01.komiku.asia"
+          }
+        ]
+      },
+      {
+        "name": "Komikzoid",
+        "packageName": "eu.kanade.tachiyomi.extension.id.komikzoid",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.komikzoid-v1.6.1.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 2556223347862084050,
+            "name": "Komikzoid",
+            "lang": "id",
+            "baseUrl": "https://01.komikzoid.id"
+          }
+        ]
+      },
+      {
+        "name": "KoronaxScan",
+        "packageName": "eu.kanade.tachiyomi.extension.id.koronaxscan",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.koronaxscan-v1.6.2.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 6708509143976405352,
+            "name": "KoronaxScan",
+            "lang": "id",
+            "baseUrl": "https://project.koronaxscan.my.id"
+          }
+        ]
+      },
+      {
+        "name": "KumaPoi",
+        "packageName": "eu.kanade.tachiyomi.extension.id.kumapoi",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.kumapoi-v1.6.8.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 5075847076783200426,
+            "name": "KumaPoi",
+            "lang": "id",
+            "baseUrl": "https://kumapoi.cc"
+          }
+        ]
+      },
+      {
+        "name": "KumoPoi",
+        "packageName": "eu.kanade.tachiyomi.extension.id.kumopoi",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.kumopoi-v1.6.7.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 5610091745946956485,
+            "name": "KumoPoi",
+            "lang": "id",
+            "baseUrl": "https://beta.kumopoi.com"
+          }
+        ]
+      },
+      {
+        "name": "Kuro Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.id.kuromanga",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.kuromanga-v1.6.4.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 3545985978448263801,
+            "name": "Kuro Manga",
+            "lang": "id",
+            "baseUrl": "https://kuromanga.id"
+          }
+        ]
+      },
+      {
+        "name": "LepoyTL",
+        "packageName": "eu.kanade.tachiyomi.extension.id.lepoytl",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.lepoytl-v1.6.23.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 1601772753251290758,
+            "name": "LepoyTL",
+            "lang": "id",
+            "baseUrl": "https://www.lepoytl.my.id"
+          }
+        ]
+      },
+      {
+        "name": "Lightsaber Scanlation",
+        "packageName": "eu.kanade.tachiyomi.extension.id.lightsaberscanlation",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.lightsaberscanlation-v1.6.20.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 8679631183751683121,
+            "name": "Lightsaber Scanlation",
+            "lang": "id",
+            "baseUrl": "https://lsscanlation.blogspot.com"
+          }
+        ]
+      },
+      {
+        "name": "LumosKomik",
+        "packageName": "eu.kanade.tachiyomi.extension.id.lumoskomik",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.lumoskomik-v1.6.60.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 2530259860313477889,
+            "name": "LumosKomik",
+            "lang": "id",
+            "baseUrl": "https://01.lumosgg.top"
+          }
+        ]
+      },
+      {
+        "name": "Luvyaa",
+        "packageName": "eu.kanade.tachiyomi.extension.id.Luvyaa",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.Luvyaa-v1.6.9.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 1316015886884953118,
+            "name": "Luvyaa",
+            "lang": "id",
+            "baseUrl": "https://v6.luvyaa.co"
+          }
+        ]
+      },
+      {
+        "name": "Maid - Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.id.maidmanga",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.maidmanga-v1.6.16.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 5716614438725518956,
+            "name": "Maid - Manga",
+            "lang": "id",
+            "baseUrl": "https://www.maid.my.id"
+          }
+        ]
+      },
+      {
+        "name": "Manga Can",
+        "packageName": "eu.kanade.tachiyomi.extension.id.mangacan",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.mangacan-v1.6.3.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 4396938423130345004,
+            "name": "Manga Can",
+            "lang": "id",
+            "baseUrl": "https://mangacanblog.com"
+          }
+        ]
+      },
+      {
+        "name": "Mangalay",
+        "packageName": "eu.kanade.tachiyomi.extension.id.mangalay",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.mangalay-v1.6.1.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 7859511511298731707,
+            "name": "Mangalay",
+            "lang": "id",
+            "baseUrl": "http://mangalay.blogspot.com"
+          }
+        ]
+      },
+      {
+        "name": "Mangapoi",
+        "packageName": "eu.kanade.tachiyomi.extension.id.mangapoi",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.mangapoi-v1.6.6.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 3996702149989218625,
+            "name": "Mangapoi",
+            "lang": "id",
+            "baseUrl": "https://mangapoi.io"
+          }
+        ]
+      },
+      {
+        "name": "Mangasusu",
+        "packageName": "eu.kanade.tachiyomi.extension.id.mangasusu",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.mangasusu-v1.6.7.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 8157748444640827548,
+            "name": "Mangasusu",
+            "lang": "id",
+            "baseUrl": "https://mangasusuku.com"
+          }
+        ]
+      },
+      {
+        "name": "Manhwa Indo",
+        "packageName": "eu.kanade.tachiyomi.extension.id.manhwaindo",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.manhwaindo-v1.6.15.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 862941840467210819,
+            "name": "Manhwa Indo",
+            "lang": "id",
+            "baseUrl": "https://www.manhwaindo.my"
+          }
+        ]
+      },
+      {
+        "name": "Manhwa List",
+        "packageName": "eu.kanade.tachiyomi.extension.id.manhwalistid",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.manhwalistid-v1.6.10.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 3111049819536223391,
+            "name": "Manhwa List",
+            "lang": "id",
+            "baseUrl": "https://m1.manhwalist.my.id"
+          }
+        ]
+      },
+      {
+        "name": "ManhwaDesu",
+        "packageName": "eu.kanade.tachiyomi.extension.id.manhwadesu",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.manhwadesu-v1.6.17.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 8258394658125354785,
+            "name": "ManhwaDesu",
+            "lang": "id",
+            "baseUrl": "https://manhwadesu.rest"
+          }
+        ]
+      },
+      {
+        "name": "ManhwaLand.baby (unoriginal)",
+        "packageName": "eu.kanade.tachiyomi.extension.id.manhwalandbaby",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.manhwalandbaby-v1.6.2.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 124510956969746592,
+            "name": "ManhwaLand.baby (unoriginal)",
+            "lang": "id",
+            "baseUrl": "https://www.manhwaland.baby"
+          }
+        ]
+      },
+      {
+        "name": "ManhwaLand.mom",
+        "packageName": "eu.kanade.tachiyomi.extension.id.manhwalandmom",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.manhwalandmom-v1.6.14.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 4281611327457686416,
+            "name": "ManhwaLand.mom",
+            "lang": "id",
+            "baseUrl": "https://link.manhwaland.land"
+          }
+        ]
+      },
+      {
+        "name": "MG Komik",
+        "packageName": "eu.kanade.tachiyomi.extension.id.mgkomik",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.mgkomik-v1.6.82.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 385263422541320229,
+            "name": "MG Komik",
+            "lang": "id",
+            "baseUrl": "https://one.mgkomik.to"
+          }
+        ]
+      },
+      {
+        "name": "Mihentai",
+        "packageName": "eu.kanade.tachiyomi.extension.id.mihentai",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.mihentai-v1.6.5.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 3141331376595743728,
+            "name": "Mihentai",
+            "lang": "id",
+            "baseUrl": "https://mihentai.net"
+          }
+        ]
+      },
+      {
+        "name": "MikoRoku",
+        "packageName": "eu.kanade.tachiyomi.extension.id.mikoroku",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.mikoroku-v1.6.24.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 3301575578433973235,
+            "name": "MikoRoku",
+            "lang": "id",
+            "baseUrl": "https://mikoroku.com"
+          }
+        ]
+      },
+      {
+        "name": "MirrorKomik",
+        "packageName": "eu.kanade.tachiyomi.extension.id.mirrorkomik",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.mirrorkomik-v1.6.1.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 6916717115805451393,
+            "name": "MirrorKomik",
+            "lang": "id",
+            "baseUrl": "https://mirrorkomik.info"
+          }
+        ]
+      },
+      {
+        "name": "MyNimeku",
+        "packageName": "eu.kanade.tachiyomi.extension.id.mynimeku",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.mynimeku-v1.6.1.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 6284366006264742121,
+            "name": "MyNimeku",
+            "lang": "id",
+            "baseUrl": "https://www.mynimeku.com"
+          }
+        ]
+      },
+      {
+        "name": "Narasi Ninja",
+        "packageName": "eu.kanade.tachiyomi.extension.id.narasininja",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.narasininja-v1.6.4.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 4748581925941451102,
+            "name": "NarasiNinja",
+            "lang": "id",
+            "baseUrl": "https://narasininja.net"
+          }
+        ]
+      },
+      {
+        "name": "Natsu",
+        "packageName": "eu.kanade.tachiyomi.extension.id.natsu",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.natsu-v1.6.43.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 778073414277513172,
+            "name": "Natsu",
+            "lang": "id",
+            "baseUrl": "https://natsu.one"
+          }
+        ]
+      },
+      {
+        "name": "NgamenKomik",
+        "packageName": "eu.kanade.tachiyomi.extension.id.ngamenkomik",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.ngamenkomik-v1.6.21.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 4607768416266139943,
+            "name": "NgamenKomik",
+            "lang": "id",
+            "baseUrl": "https://ngamenkomik05.blogspot.com"
+          }
+        ]
+      },
+      {
+        "name": "Ngomik (unoriginal)",
+        "packageName": "eu.kanade.tachiyomi.extension.id.ngomik",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.ngomik-v1.6.8.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 5360960267485387879,
+            "name": "Ngomik (unoriginal)",
+            "lang": "id",
+            "baseUrl": "https://02.ngomik.cc"
+          }
+        ]
+      },
+      {
+        "name": "Noromax",
+        "packageName": "eu.kanade.tachiyomi.extension.id.noromax",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.noromax-v1.6.7.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 2636071300407720294,
+            "name": "Noromax",
+            "lang": "id",
+            "baseUrl": "https://noromax02.my.id"
+          }
+        ]
+      },
+      {
+        "name": "Omicaso",
+        "packageName": "eu.kanade.tachiyomi.extension.id.omicaso",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.omicaso-v1.6.5.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 7347711054392056906,
+            "name": "Omicaso",
+            "lang": "id",
+            "baseUrl": "https://omicaso.org"
+          }
+        ]
+      },
+      {
+        "name": "Ota Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.id.otascans",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.otascans-v1.6.72.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 2170345400165397182,
+            "name": "Ota Scans",
+            "lang": "id",
+            "baseUrl": "https://yurilab.top"
+          }
+        ]
+      },
+      {
+        "name": "Pix Hentai",
+        "packageName": "eu.kanade.tachiyomi.extension.id.pixhentai",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.pixhentai-v1.6.1.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 7447468764477211885,
+            "name": "Pix Hentai",
+            "lang": "id",
+            "baseUrl": "https://pixhentai.com"
+          }
+        ]
+      },
+      {
+        "name": "Pramramadhan",
+        "packageName": "eu.kanade.tachiyomi.extension.id.pramramadhan",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.pramramadhan-v1.6.4.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 637793516114361627,
+            "name": "Pramramadhan",
+            "lang": "id",
+            "baseUrl": "https://01.pramramadhan.my.id"
+          }
+        ]
+      },
+      {
+        "name": "ReYume",
+        "packageName": "eu.kanade.tachiyomi.extension.id.inazumanga",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.inazumanga-v1.6.50.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 1645729642561182833,
+            "name": "ReYume",
+            "lang": "id",
+            "baseUrl": "https://www.re-yume.my.id"
+          }
+        ]
+      },
+      {
+        "name": "Riztranslation",
+        "packageName": "eu.kanade.tachiyomi.extension.id.riztranslation",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.riztranslation-v1.6.2.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 7209416153926734838,
+            "name": "Riztranslation",
+            "lang": "id",
+            "baseUrl": "https://riztranslation.pages.dev"
+          }
+        ]
+      },
+      {
+        "name": "Roseveil",
+        "packageName": "eu.kanade.tachiyomi.extension.id.roseveil",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.roseveil-v1.6.8.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 5328028029485519937,
+            "name": "Roseveil",
+            "lang": "id",
+            "baseUrl": "https://roseveil.my.id"
+          }
+        ]
+      },
+      {
+        "name": "Rosyscans",
+        "packageName": "eu.kanade.tachiyomi.extension.id.rosyscans",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.rosyscans-v1.6.2.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 9147884000487951300,
+            "name": "Rosyscans",
+            "lang": "id",
+            "baseUrl": "https://rosyscans.com"
+          }
+        ]
+      },
+      {
+        "name": "Ryukomik",
+        "packageName": "eu.kanade.tachiyomi.extension.id.ryukomik",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.ryukomik-v1.6.3.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 8514921831398456146,
+            "name": "Ryukomik",
+            "lang": "id",
+            "baseUrl": "https://ryukomik.com"
+          }
+        ]
+      },
+      {
+        "name": "Sasangeyou",
+        "packageName": "eu.kanade.tachiyomi.extension.id.sasangeyou",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.sasangeyou-v1.6.2.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 1153502662292268302,
+            "name": "Sasangeyou",
+            "lang": "id",
+            "baseUrl": "https://sasangeyou.net"
+          }
+        ]
+      },
+      {
+        "name": "Sekte Doujin",
+        "packageName": "eu.kanade.tachiyomi.extension.id.sektedoujin",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.sektedoujin-v1.6.9.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 7949854430526190429,
+            "name": "Sekte Doujin",
+            "lang": "id",
+            "baseUrl": "https://sektedoujin.cc"
+          }
+        ]
+      },
+      {
+        "name": "Sekte Komik",
+        "packageName": "eu.kanade.tachiyomi.extension.id.sektekomik",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.sektekomik-v1.6.1.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 7081372932062301579,
+            "name": "Sekte Komik",
+            "lang": "id",
+            "baseUrl": "https://01.sektekomik.id"
+          }
+        ]
+      },
+      {
+        "name": "Shinigami",
+        "packageName": "eu.kanade.tachiyomi.extension.id.shinigami",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.shinigami-v1.6.86.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 3411809758861089969,
+            "name": "Shinigami",
+            "lang": "id",
+            "baseUrl": "https://s1.shinigami.mx"
+          }
+        ]
+      },
+      {
+        "name": "Shiro Doujin",
+        "packageName": "eu.kanade.tachiyomi.extension.id.shirodoujin",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.shirodoujin-v1.6.8.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 8468586261171749665,
+            "name": "Shiro Doujin",
+            "lang": "id",
+            "baseUrl": "https://shirodoujin.com"
+          }
+        ]
+      },
+      {
+        "name": "ShiyuraSub",
+        "packageName": "eu.kanade.tachiyomi.extension.id.shiyurasub",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.shiyurasub-v1.6.21.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 7106013231844823613,
+            "name": "ShiyuraSub",
+            "lang": "id",
+            "baseUrl": "https://shiyurasub.blogspot.com"
+          }
+        ]
+      },
+      {
+        "name": "Siikomik",
+        "packageName": "eu.kanade.tachiyomi.extension.id.siimanga",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.siimanga-v1.6.62.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 4762501899936439936,
+            "name": "Siikomik",
+            "lang": "id",
+            "baseUrl": "https://siikomik.com"
+          }
+        ]
+      },
+      {
+        "name": "Softkomik",
+        "packageName": "eu.kanade.tachiyomi.extension.id.softkomik",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.softkomik-v1.6.7.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 4398521787288838980,
+            "name": "Softkomik",
+            "lang": "id",
+            "baseUrl": "https://softkomik.app"
+          }
+        ]
+      },
+      {
+        "name": "Soul Scans",
+        "packageName": "eu.kanade.tachiyomi.extension.id.soulscans",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.soulscans-v1.6.11.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 8061354444776372735,
+            "name": "Soul Scans",
+            "lang": "id",
+            "baseUrl": "https://s2.soulscans.fit"
+          }
+        ]
+      },
+      {
+        "name": "Story About Us",
+        "packageName": "eu.kanade.tachiyomi.extension.id.storyaboutus",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.storyaboutus-v1.6.1.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 2424286971640099156,
+            "name": "Story About Us",
+            "lang": "id",
+            "baseUrl": "https://storyabout-us.com"
+          }
+        ]
+      },
+      {
+        "name": "TheManga",
+        "packageName": "eu.kanade.tachiyomi.extension.id.themanga",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.themanga-v1.6.51.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 4154955713546598190,
+            "name": "TheManga",
+            "lang": "id",
+            "baseUrl": "https://themanga.site"
+          }
+        ]
+      },
+      {
+        "name": "Thrive.moe",
+        "packageName": "eu.kanade.tachiyomi.extension.id.thrivemoe",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.thrivemoe-v1.6.0.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 7393757347027318072,
+            "name": "Thrive.moe",
+            "lang": "id",
+            "baseUrl": "https://thrive.moe"
+          }
+        ]
+      },
+      {
+        "name": "VoraToon",
+        "packageName": "eu.kanade.tachiyomi.extension.id.komikcast",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.komikcast-v1.6.92.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 972717448578983812,
+            "name": "VoraToon",
+            "lang": "id",
+            "baseUrl": "https://voratoon.co"
+          }
+        ]
+      },
+      {
+        "name": "West Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.id.westmanga",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.westmanga-v1.6.6.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": false
+        },
+        "sources": [
+          {
+            "id": 8883916630998758688,
+            "name": "West Manga",
+            "lang": "id",
+            "baseUrl": "https://v1.westmanga.my"
+          }
+        ]
+      },
+      {
+        "name": "Wurmz",
+        "packageName": "eu.kanade.tachiyomi.extension.id.wurmz",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.wurmz-v1.6.5.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 925868633785419090,
+            "name": "Wurmz",
+            "lang": "id",
+            "baseUrl": "https://wurmz.net"
+          }
+        ]
+      },
+      {
+        "name": "YuKomik",
+        "packageName": "eu.kanade.tachiyomi.extension.id.yukomik",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/TrZilver/mihon-id-extensions/main/repo/tachiyomi-id.yukomik-v1.6.1.apk"
+        },
+        "meta": {
+          "language": "id",
+          "nsfw": true
+        },
+        "sources": [
+          {
+            "id": 7155209849044098012,
+            "name": "YuKomik",
+            "lang": "id",
+            "baseUrl": "https://v1.yukomik.com"
+          }
+        ]
+      }
+    ]
+  }
+}
