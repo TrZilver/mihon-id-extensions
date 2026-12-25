@@ -1,0 +1,20 @@
+import io.github.keiyoushi.gradle.api.ContentWarning
+
+plugins {
+    alias(kei.plugins.extension)
+}
+
+keiyoushi {
+    name = "Bacami"
+    versionCode = 3
+    contentWarning = ContentWarning.SAFE
+
+    source {
+        lang = "id"
+        baseUrl = "https://v1.bacami.site"
+    }
+
+    deeplink {
+        path("/..*")
+    }
+}

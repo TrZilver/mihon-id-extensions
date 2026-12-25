@@ -1,0 +1,17 @@
+import io.github.keiyoushi.gradle.api.ContentWarning
+
+plugins {
+    alias(kei.plugins.extension)
+}
+
+keiyoushi {
+    name = "ReYume"
+    versionCode = 30
+    contentWarning = ContentWarning.SAFE
+    theme = "zeistmanga"
+
+    source {
+        lang = "id"
+        baseUrl = "https://www.re-yume.my.id"
+    }
+}

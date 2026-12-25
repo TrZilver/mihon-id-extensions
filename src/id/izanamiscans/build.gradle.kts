@@ -1,0 +1,17 @@
+import io.github.keiyoushi.gradle.api.ContentWarning
+
+plugins {
+    alias(kei.plugins.extension)
+}
+
+keiyoushi {
+    name = "Izanami Scans"
+    versionCode = 1
+    contentWarning = ContentWarning.SAFE
+    theme = "mangathemesia"
+
+    source {
+        lang = "id"
+        baseUrl = "https://izanamiscans.my.id"
+    }
+}
