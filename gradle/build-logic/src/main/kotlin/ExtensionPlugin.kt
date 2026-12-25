@@ -61,7 +61,7 @@ class ExtensionPlugin : Plugin<Project> {
         val pkgName = keiyoushi.pkgName.orElse(dirSuffix)
 
         android {
-            namespace = "eu.kanade.tachiyomi.extension"
+            namespace = "io.github.gilbert.extensions"
 
             sourceSets {
                 named("main") {
@@ -141,7 +141,7 @@ class ExtensionPlugin : Plugin<Project> {
         val libVersionCode = EXTENSION_LIB_VERSION.split(".").joinToString("") { it.padStart(2, '0') }.toInt()
         val androidVersionCodeProvider = versionCodeProvider.map { libVersionCode * 1000 + it }
 
-        configureRuntimeConsumer(provider { "eu.kanade.tachiyomi.extension.$dirSuffix" })
+        configureRuntimeConsumer(provider { "io.github.gilbert.extensions.$dirSuffix" })
 
         val themeDeeplinks = themeExtension
             .flatMap { it.deeplinks }
@@ -300,7 +300,7 @@ class ExtensionPlugin : Plugin<Project> {
                 inputs.file(translationsFile)
             }
 
-            val packageName = "eu.kanade.tachiyomi.extension.${pkgName.get()}"
+            val packageName = "io.github.gilbert.extensions.${pkgName.get()}"
             val sourceInfos = resolvedSources.map { source ->
                 SourceMetadata(
                     id = source.id,
